@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação da Feira de Bobó de Frango</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Avalie o Bobó de Frango! </h1>
+        
+
+        <form id="formAvaliacao">
+
+            <div class="avaliacao-item">
+                <h3>1. Comida </h3>
+                <div class="estrelas" id="avaliacao-comida">
+                    <input type="radio" id="comida-star5" name="comida" value="5" required><label for="comida-star5" title="Divino!">★</label>
+                    <input type="radio" id="comida-star4" name="comida" value="4"><label for="comida-star4" title="Saboroso!">★</label>
+                    <input type="radio" id="comida-star3" name="comida" value="3"><label for="comida-star3" title="Bom">★</label>
+                    <input type="radio" id="comida-star2" name="comida" value="2"><label for="comida-star2" title="Falta tempero">★</label>
+                    <input type="radio" id="comida-star1" name="comida" value="1"><label for="comida-star1" title="Não Gostei">★</label>
+                </div>
+            </div>
+
+            <div class="avaliacao-item">
+                <h3>2. Decoração</h3>
+                <div class="estrelas" id="avaliacao-decoracao">
+                    <input type="radio" id="decoracao-star5" name="decoracao" value="5" required><label for="decoracao-star5" title="Excelente">★</label>
+                    <input type="radio" id="decoracao-star4" name="decoracao" value="4"><label for="decoracao-star4" title="Muito Bom">★</label>
+                    <input type="radio" id="decoracao-star3" name="decoracao" value="3"><label for="decoracao-star3" title="Bom">★</label>
+                    <input type="radio" id="decoracao-star2" name="decoracao" value="2"><label for="decoracao-star2" title="Ruim">★</label>
+                    <input type="radio" id="decoracao-star1" name="decoracao" value="1"><label for="decoracao-star1" title="Péssimo">★</label>
+                </div>
+            </div>
+
+            <div class="avaliacao-item">
+                <h3>3. Atendimento</h3>
+                <div class="estrelas" id="avaliacao-atendimento">
+                    <input type="radio" id="atendimento-star5" name="atendimento" value="5" required><label for="atendimento-star5" title="Excelente">★</label>
+                    <input type="radio" id="atendimento-star4" name="atendimento" value="4"><label for="atendimento-star4" title="Muito Bom">★</label>
+                    <input type="radio" id="atendimento-star3" name="atendimento" value="3"><label for="atendimento-star3" title="Bom">★</label>
+                    <input type="radio" id="atendimento-star2" name="atendimento" value="2"><label for="atendimento-star2" title="Ruim">★</label>
+                    <input type="radio" id="atendimento-star1" name="atendimento" value="1"><label for="atendimento-star1" title="Péssimo">★</label>
+                </div>
+            </div>
+            
+            <div class="avaliacao-item">
+                <h3>Sugestões e Elogios (Opcional)</h3>
+                <textarea id="comentarios" rows="4" placeholder="Algum toque especial para o próximo bobó?"></textarea>
+            </div>
+
+            <button type="submit">Enviar Avaliação!</button>
+        </form>
+
+        <div id="mensagem-sucesso" class="hidden">
+            <h2>🎉  Avaliação Enviada com Sucesso!</h2>
+            <p>Obrigado por nos ajudar.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

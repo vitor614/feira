@@ -1,0 +1,131 @@
+body {
+    font-family: 'Arial', sans-serif;
+    
+    background-color: #edeae1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+
+    background-image: 
+        linear-gradient(var(--cor-fundo-overlay), var(--cor-fundo-overlay)),
+        url('imagem.de.fundo.jpg')
+}
+
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+}
+
+
+h1 {
+    color: #ff9933; 
+    margin-bottom: 5px;
+    font-size: 1.8em;
+}
+
+p {
+    color: #6a5a40;
+    margin-bottom: 25px;
+}
+
+.avaliacao-item {
+    margin-bottom: 25px;
+    padding: 18px;
+    border: 1px solid #f0e9d6;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+h3 {
+    margin-top: 0;
+    color: #4a3f30;
+    font-size: 1.15em;
+    border-bottom: 2px solid #ffcc66; 
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+
+.estrelas {
+    direction: rtl; 
+    display: inline-block;
+    unicode-bidi: bidi-override;
+}
+
+.estrelas input[type="radio"] {
+    display: none;
+}
+
+.estrelas label {
+    font-size: 35px;
+    color: #ccc; 
+    cursor: pointer;
+    padding: 0 3px;
+    transition: color 0.2s;
+}
+
+.estrelas input[type="radio"]:checked ~ label {
+    
+    color: #ffcc00; 
+}
+
+.estrelas label:hover,
+.estrelas label:hover ~ label {
+    color: #ffaa00; 
+}
+
+
+textarea {
+    width: 95%;
+    padding: 12px;
+    border: 1px solid #ffcc66; 
+    border-radius: 5px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+button {
+    
+    background-color: #e65100; 
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px; 
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 300px;
+}
+
+button:hover {
+    background-color: #c04400;
+    transform: translateY(-2px);
+}
+
+
+.hidden {
+    display: none;
+}
+
+#mensagem-sucesso {
+    
+    background-color: #e8f5e9;
+    color: #388e3c;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #a5d6a7;
+    font-size: 1.1em;
+}
